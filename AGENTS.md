@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the supplied finite Sandbox fixture in `src/data/amostra.ts` and financial interpretation/calculations in `src/services/financeService.ts`; this read-only service boundary allows Stage 2 to replace local queries without changing the chat UI.
+- Stage 1 uses in-memory conversation state only, with no credentials, persistence or external inference; this keeps the educational demonstration self-contained.
