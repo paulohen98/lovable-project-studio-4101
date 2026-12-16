@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "pluggy": {
+      "type": "http",
+      "url": "https://mcp.pluggy.ai/mcp"
+    },
+    "plaid": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": ["--with", "plaid-python<48", "mcp-server-plaid"],
+      "env": {
+        "PLAID_CLIENT_ID": "${PLAID_CLIENT_ID}",
+        "PLAID_SECRET": "${PLAID_SECRET}"
+      }
+    }
+  }
+}

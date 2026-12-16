@@ -30,3 +30,16 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+*.backup*
+config.toml
+.claude/settings.local.json
+
+# Arquivos temporários de consulta (podem conter access_token)
+tmp/
+*.token
+plaid-resposta-*.json
